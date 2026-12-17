@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../OSPanel/home/phpmyadmin/sql"
+		},
+		{
+			"path": "../my-site"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lab5-pwa"
+	}
+}

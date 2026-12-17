@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личная визитка PWA</title>
+  <!-- Цвет вкладки/шапки браузера и мобильной строки состояния -->
+  <meta name="theme-color" content="#2563eb" />
+  <!-- Подключение Web App Manifest -->
+  <link rel="manifest" href="./manifest.json" />
+  <!-- Стили страницы -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <img src="./images/logo.png" alt="Логотип PWA" class="logo" />
+    <h1>Личная страница-визитка</h1>
+    <p>Прогрессивное веб-приложение (PWA), работающее в офлайн-режиме.</p>
+    
+    <button id="actionBtn" type="button">Нажми меня</button>
+    <p id="statusText" class="status">Статус: готово к работе</p>
+  </main>
+
+  <!-- Скрипт с регистрацией Service Worker -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
